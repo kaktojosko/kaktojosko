@@ -12,7 +12,7 @@
   - [Инструменты: генератор User Story и конструктор Use Case](https://sawiki.ru/tools)
   - [Как устроено закрытое обучение и менторство](https://sawiki.ru/mentoring)
   - [RSS-лента обновлений](https://sawiki.ru/rss.xml) | [Версия базы для LLM (llms.txt)](https://sawiki.ru/llms.txt)
-- **[sa-wiki-content](https://github.com/kaktojosko/sa-wiki-content)** - открытый репозиторий со статьями, диаграммами и структурой SA Wiki (лицензия CC BY 4.0).
+- **[sa-wiki-content](https://github.com/kaktojosko/sa-wiki-content)** - открытый репозиторий со статьями, диаграммами и структурой SA Wiki (лицензия CC BY-SA 4.0).
 - **VEKTORAL** - закрытая учебная платформа для участников менторства с пошаговой программой, тестами и практическими заданиями с проверкой.
 - **[Бот для резюме (@TaffyCatBot)](https://t.me/TaffyCatBot)** - Telegram-бот для работы с резюме.
 
